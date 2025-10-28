@@ -1,0 +1,28 @@
+{
+  "application": {
+    "name": "Git練習用サンプルアプリ",
+    "version": "1.0.0",
+    "description": "Gitコマンドの学習用サンプルアプリケーション"
+  },
+  "database": {
+    "type": "sqlite",
+    "filename": "sample.db",
+    "enable_logging": false
+  },
+  "server": {
+    "host": "localhost",
+    "port": 8000,
+    "debug": true
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "app.log"
+  },
+  "features": {
+    "user_authentication": false,
+    "data_management": false,
+    "report_generation": false,
+    "settings_management": false
+  }
+}
